@@ -15,3 +15,9 @@
 | `load_fever` | sizes → `(train, dev, test)` | Loads the dataset, builds the three splits from FEVER's train, validation and test, then removes claims that appear in more than one split so nothing leaks. |
 
 
+## src/metrics.py
+- This code file has functions namely:
+1) `f1_for_label`: This function calculates the f1_score per label.
+2) `macro_f1`: This function calculates the macro f1, which is the f1 score average per label. 
+3) `accuracy`: This function calculates the accuracy score by following the simple formula : TP/ Total Number of values
+4) `confusion_matrix`: This function calculates the confusion matrix. 

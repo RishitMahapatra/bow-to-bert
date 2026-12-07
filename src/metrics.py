@@ -95,7 +95,8 @@ def confusion_matrix (y_true, y_pred, labels = LABELS):
             row.append(count)
         matrix.append(row)
     return matrix 
-#testing accuracy score function
+
+#main function for testing purpose
 if __name__ == "__main__":
     gold = ["SUPPORTS", "SUPPORTS", "REFUTES", "NEI", "NEI", "NEI"]
     pred = ["SUPPORTS", "REFUTES", "REFUTES", "NEI", "NEI", "SUPPORTS"]
@@ -104,4 +105,4 @@ if __name__ == "__main__":
     print ("accuracy_score=", accuracy(gold, pred))
     for row in confusion_matrix(gold, pred):
         print(row)
-        
+
