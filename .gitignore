@@ -2,4 +2,4 @@
 data/
 src/__pycache__/
 .vscode/
-embedding_cache/
+embeddings_cache
