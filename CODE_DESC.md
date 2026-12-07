@@ -21,3 +21,5 @@
 2) `macro_f1`: This function calculates the macro f1, which is the f1 score average per label. 
 3) `accuracy`: This function calculates the accuracy score by following the simple formula : TP/ Total Number of values
 4) `confusion_matrix`: This function calculates the confusion matrix. 
+
+
