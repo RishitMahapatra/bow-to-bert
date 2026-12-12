@@ -3,4 +3,5 @@ data/
 src/__pycache__/
 .vscode/
 embeddings_cache/
-images/
+runs/bert/
+__pycache__/
