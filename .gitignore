@@ -3,4 +3,4 @@ data/
 src/__pycache__/
 .vscode/
 embeddings_cache/
-
+images/
