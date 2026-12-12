@@ -1,8 +1,10 @@
-# fever-ladder
+# Fever-Ladder
 
 Three ways to check a claim against evidence, from cheap to expensive, built one small function at a time to see what each step up actually buys.
 
-![The three rungs of the ladder](docs/ladder.png)
+<p align = "center">
+<img width="1800" height="920" alt="ladder" src="https://github.com/user-attachments/assets/a00c991a-0150-4459-ac50-d5a59d41c758" />
+</p>
 
 ## What this project is about
 
@@ -30,7 +32,9 @@ Everything runs locally. No API keys: embeddings come from Ollama, and DistilBER
 
 ## Results (dev set, 1,200 claims, 400 per label)
 
-![Dev macro-F1 per model](docs/results.png)
+<p align="center">
+<img width="1800" height="880" alt="results" src="https://github.com/user-attachments/assets/19062efe-40f8-4a23-aaf0-c3a62960b1c6" />
+</p>
 
 | Model | Dev macro-F1 | Trained params | Training time |
 |---|---|---|---|
