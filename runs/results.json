@@ -1,0 +1,27 @@
+{
+  "bow": {
+    "C": 3.0,
+    "n_features": 54761,
+    "n_params": 164286,
+    "train_seconds": 5.806467056274414
+  },
+  "bow_claim_only": {
+    "C": 0.3,
+    "n_features": 12631,
+    "n_params": 37896,
+    "train_seconds": 1.3640661239624023
+  },
+  "embeddings": {
+    "C": 0.3,
+    "n_features": 3072,
+    "n_params": 9219,
+    "train_seconds": 8.19387698173523
+  },
+  "distilbert": {
+    "macro_f1": 0.7984472809887704,
+    "shuffled_macro_f1": 0.17532828509546894,
+    "shuffled_NEI_count": 1192,
+    "n_params": 66955779,
+    "seconds": 1805.5
+  }
+}
