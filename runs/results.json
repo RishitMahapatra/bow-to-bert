@@ -1,21 +1,42 @@
 {
   "bow": {
+    "macro_f1": 0.5366,
+    "per_label_f1": {
+      "SUPPORTS": 0.507,
+      "REFUTES": 0.595,
+      "NEI": 0.508
+    },
+    "hardest_label": "SUPPORTS",
     "C": 3.0,
     "n_features": 54761,
     "n_params": 164286,
-    "train_seconds": 5.806467056274414
+    "train_seconds": 5.766272068023682
   },
   "bow_claim_only": {
+    "macro_f1": 0.4992,
+    "per_label_f1": {
+      "SUPPORTS": 0.483,
+      "REFUTES": 0.581,
+      "NEI": 0.434
+    },
+    "hardest_label": "NEI",
     "C": 0.3,
     "n_features": 12631,
     "n_params": 37896,
-    "train_seconds": 1.3640661239624023
+    "train_seconds": 1.3682029247283936
   },
   "embeddings": {
+    "macro_f1": 0.6872,
+    "per_label_f1": {
+      "SUPPORTS": 0.71,
+      "REFUTES": 0.641,
+      "NEI": 0.711
+    },
+    "hardest_label": "REFUTES",
     "C": 0.3,
     "n_features": 3072,
     "n_params": 9219,
-    "train_seconds": 8.19387698173523
+    "train_seconds": 8.355889797210693
   },
   "distilbert": {
     "macro_f1": 0.7984472809887704,
