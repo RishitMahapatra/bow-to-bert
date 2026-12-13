@@ -1,8 +1,7 @@
 .venv/
-data/
-src/__pycache__/
 .vscode/
+data/
 embeddings_cache/
 runs/bert/
 __pycache__/
-docs/
+.DS_Store
