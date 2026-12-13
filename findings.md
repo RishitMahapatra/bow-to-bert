@@ -16,6 +16,11 @@ Data: FEVER with gold evidence (`copenlu/fever_gold_evidence`), my own balanced 
 - **Embeddings to DistilBERT: +0.111 macro-F1, but about 7,000x more trained parameters and over 200x the training time.** Worth it only if accuracy is the priority; for a quick, cheap baseline the embeddings rung gives most of the benefit.
 - The word-count model keeps claim and evidence apart and never compares them, the embedding model compares two single vectors, and DistilBERT reads both together. The gains follow how much each can relate the claim to the evidence.
 
+<p align = center>
+  <img width="1600" height="880" alt="cost" src="https://github.com/user-attachments/assets/f6dc05d6-9620-4c87-bba3-220256abf763" /></p>
+  
+
+
 ## 2. Which label is hardest?
 
 | Model | SUPPORTS | REFUTES | NEI | Hardest |
@@ -29,6 +34,10 @@ Data: FEVER with gold evidence (`copenlu/fever_gold_evidence`), my own balanced 
 - The embeddings find REFUTES hardest (0.641): contradicting evidence often shares most of its words and meaning with the claim, so the two vectors look alike.
 - I did not compute confusion matrices or DistilBERT's per-label scores here, so I make no claim about which labels get mistaken for which.
 
+<p align = center>
+  <img width="1600" height="880" alt="per_label" src="https://github.com/user-attachments/assets/2a2183d9-b7df-42db-b0d9-44d77e87d769" />
+</p>
+
 ## 3. Do the models use the evidence?
 
 | Check | Result |
@@ -40,6 +49,10 @@ Data: FEVER with gold evidence (`copenlu/fever_gold_evidence`), my own balanced 
 - **BoW barely uses the evidence.** Claim-only BoW reaches 0.499, far above the 0.333 chance level, so the claim wording alone leaks the label. The evidence adds only 0.038, and most of that is on NEI (0.434 to 0.508).
 - **DistilBERT clearly uses it.** When each claim gets another pair's evidence, macro-F1 falls below chance, because the model sees evidence unrelated to the claim and answers NEI almost every time.
 - The claim-only result suggests FEVER's claims carry label hints in their wording (for example negation in refuted claims). I have not yet checked the top BoW features to confirm this.
+
+<p align = center>
+  <img width="1600" height="880" alt="evidence" src="https://github.com/user-attachments/assets/c637b173-e88a-4447-bd46-99d113e2f122" />
+</p>
 
 ## Caveats
 
