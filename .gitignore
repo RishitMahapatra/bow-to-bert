@@ -5,3 +5,4 @@ src/__pycache__/
 embeddings_cache/
 runs/bert/
 __pycache__/
+docs/
